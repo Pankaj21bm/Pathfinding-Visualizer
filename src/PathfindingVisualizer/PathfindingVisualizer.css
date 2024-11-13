@@ -1,0 +1,82 @@
+.grid {
+  margin: 15px 0 0;
+  font-size: 0;
+  /* background: #c30505; */
+} 
+
+#buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 5px;
+}
+
+.button {
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 5px 15px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background-color: #3e8e41;
+}
+
+.button.clicked {
+  background-color: #666;
+  color: #fff;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 5px 15px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.dropbtn:hover {
+  background-color: #3e8e41;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: rgb(84, 59, 77);
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.dropdown-content button {
+  color: #333;
+  padding: 5px 5px;
+  text-decoration: none;
+  display: block;
+  font-size: 13px;
+  color: white;
+  white-space: nowrap;
+}
+
+.dropdown-content button:hover {
+  background-color: #508b6d;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #3e8e41;
+} 
